@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-# I'm César Henrique - Full Stack Developer on Development
+# I'm César Henrique - Full Stack Developer 1n Development
 #### *Mockup readme.md*
 
 ![Profile Banner](https://github.com/doncsar.png)
